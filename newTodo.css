@@ -1,0 +1,45 @@
+ul {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+li {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    background-color: whitesmoke;
+    padding: 10px;
+    border-radius: 4px;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: box-shadow 0.5s;
+}
+
+li:hover {
+    box-shadow: 0 2px 8px rgba(185, 182, 182, 0.5);
+}
+
+ul li p {
+    flex: 1;
+    overflow: wrap;
+}
+
+#deleteBtn {
+    background-color: #e00000;
+    padding: 2px 8px;
+    border-radius: 5px;
+    color: white;
+}
+#deleteBtn:hover {
+    cursor: pointer;
+    background-color: #b80000;
+}
+
+input[type="checkbox"] {
+    height: 15px;
+    width:15px;
+}
